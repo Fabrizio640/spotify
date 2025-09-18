@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #000;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+#logo-header img{
+    width: 5%;
+    height: auto;
+}
+.nav{
+    width: 30%;
+}
+.nav a{
+    text-decoration: none;
+    color: #b3b3b3;
+    margin: 3px;
+    float: right;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 0.7em;
+    margin-top: 6%;
+}
+nav a:houver{
+    color: #fff;
+    font-size: 0.72em;
+}
+.nav button{
+   float: right;
+   width: 15%;
+   height: 6vh;
+   border-radius: 25px;
+   border: 0;
+   margin-left: 5%;
+}
